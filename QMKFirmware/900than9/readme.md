@@ -1,27 +1,15 @@
-# 900than9
+# MF80-900Than9 firmware
 
-![900than9](imgur.com image replace me!)
+[VIA · 900Than9](via.json) · [Default keymap](keymaps/default/keymap.c)
 
-*A short description of the keyboard/project*
+VIA separates **Bottom Row** (Tsangan, WKL, HHKB or True HHKB) from **Spacebar Style**.
 
-* Keyboard Maintainer: [my-fi](https://github.com/my-fi)
-* Hardware Supported: *The PCBs, controllers supported*
-* Hardware Availability: *Links to where you can find this hardware*
+**Lighting → LED Indicator Options** lets each LED follow Caps Lock or Scroll Lock.
 
-Make example for this keyboard (after setting up your build environment):
+## QMK
 
-    make 900than9:default
+`qmk_firmware/keyboards/myfi/900than9/`
 
-Flashing example for this keyboard:
-
-    make 900than9:default:flash
-
-See the [build environment setup](https://docs.qmk.fm/#/getting_started_build_tools) and the [make instructions](https://docs.qmk.fm/#/getting_started_make_guide) for more information. Brand new to QMK? Start with our [Complete Newbs Guide](https://docs.qmk.fm/#/newbs).
-
-## Bootloader
-
-Enter the bootloader in 3 ways:
-
-* **Bootmagic reset**: Hold down the key at (0,0) in the matrix (usually the top left key or Escape) and plug in the keyboard
-* **Physical reset button**: Briefly press the button on the back of the PCB - some may have pads you must short instead
-* **Keycode in layout**: Press the key mapped to `QK_BOOT` if it is available
+```sh
+qmk compile -kb myfi/900than9 -km default
+```
