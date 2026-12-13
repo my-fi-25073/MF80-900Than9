@@ -1,16 +1,8 @@
 # MF80-900Than9
 
-[QMK](QMKFirmware/900than9/readme.md) · [VIA](QMKFirmware/900than9/via.json)
+[900Than9 Rev3](https://github.com/my-fi-25073/MF80/tree/main/KicadFiles/MF80-900Than9) is now maintained in [MF80](https://github.com/my-fi-25073/MF80).
 
-## PCB revisions
-
-| Revision | KiCad |
-| --- | --- |
-| Rev1 | [Project](KicadFiles/Non-LED/900Than9.kicad_pro) · [Schematic](KicadFiles/Non-LED/900Than9.kicad_sch) · [PCB](KicadFiles/Non-LED/900Than9.kicad_pcb) |
-| Rev2 | [Project](KicadFiles/Rev2/900Than9.kicad_pro) · [Schematic](KicadFiles/Rev2/900Than9.kicad_sch) · [PCB](KicadFiles/Rev2/900Than9.kicad_pcb) |
-| Rev3 | [Project](KicadFiles/Rev3/900Than9.kicad_pro) · [Schematic](KicadFiles/Rev3/900Than9.kicad_sch) · [PCB](KicadFiles/Rev3/900Than9.kicad_pcb) |
-
-[MF80 series](https://github.com/my-fi-25073/MF80)
+[QMK](https://github.com/my-fi-25073/MF80/tree/main/FirmwareFiles/900than9) · [VIA](https://github.com/my-fi-25073/MF80/blob/main/FirmwareFiles/900than9/via.json)
 
 ## Licenses
 
